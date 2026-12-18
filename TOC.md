@@ -5,3 +5,4 @@
 * [02. 코스 1~2: 데이터 사고방식과 문제 정의 (Ask)](02-foundations.md)
 * [03. 코스 3~4: 데이터 수집과 클렌징 (SQL & 스프레드시트)](03-prepare-process.md)
 * [04. 코스 5~6: 분석과 시각화 스토리텔링 (Tableau)](04-analyze-visualize.md)
+* [05. 코스 7: Python 데이터 분석 입문 & AI 도구 활용](05-python-and-ai.md)
