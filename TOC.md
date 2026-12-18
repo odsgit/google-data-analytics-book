@@ -6,3 +6,4 @@
 * [03. 코스 3~4: 데이터 수집과 클렌징 (SQL & 스프레드시트)](03-prepare-process.md)
 * [04. 코스 5~6: 분석과 시각화 스토리텔링 (Tableau)](04-analyze-visualize.md)
 * [05. 코스 7: Python 데이터 분석 입문 & AI 도구 활용](05-python-and-ai.md)
+* [06. 코스 8~9: 캡스톤 프로젝트와 GitHub 포트폴리오 배포](06-capstone-github.md)
