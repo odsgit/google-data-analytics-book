@@ -3,3 +3,4 @@
 * [00. 서문: 당신이 찾는 자격증이 맞는지부터 확인하세요](00-intro.md)
 * [01. 최신 커리큘럼 변화와 최소 비용 완주 전략](01-cost-and-strategy.md)
 * [02. 코스 1: Foundations — 데이터 분석 기초와 사고방식](02-course1-foundations.md)
+* [03. 코스 2: Ask — 데이터 기반 의사결정을 위한 문제 정의](03-course2-ask.md)
