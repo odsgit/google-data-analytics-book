@@ -9,3 +9,4 @@
 * [06. 코스 5: Analyze — 데이터 집계·결합과 인사이트 도출](06-course5-analyze.md)
 * [07. 코스 6: Share — Tableau Public 시각화와 스토리텔링](07-course6-share.md)
 * [08. 코스 7: Data Analysis with Python — Google Colab과 Pandas 실전](08-course7-python.md)
+* [09. 코스 8: AI Tools & Capstone 준비 — AI 분석 보조와 프로젝트 설계](09-course8-ai.md)
