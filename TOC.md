@@ -11,3 +11,4 @@
 * [08. 코스 7: Data Analysis with Python — Google Colab과 Pandas 실전](08-course7-python.md)
 * [09. 코스 8: AI Tools & Capstone 준비 — AI 분석 보조와 프로젝트 설계](09-course8-ai.md)
 * [10. 코스 9: Capstone & GitHub 포트폴리오 배포](10-course9-capstone.md)
+* [11. 수료 이후: 냉정한 현실 점검과 다음 단계 로드맵](11-next-steps.md)
