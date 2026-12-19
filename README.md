@@ -24,18 +24,20 @@
 
 ## 전체 목차 (총 12챕터)
 
-* [00. 서문: 당신이 찾는 자격증이 맞는지부터 확인하세요](00-intro.md)
-* [01. 최신 커리큘럼 변화와 최소 비용 완주 전략](01-cost-and-strategy.md)
-* [02. 코스 1: Foundations — 데이터 분석 기초와 사고방식](02-course1-foundations.md)
-* [03. 코스 2: Ask — 데이터 기반 의사결정을 위한 문제 정의](03-course2-ask.md)
-* [04. 코스 3: Prepare — 데이터 수집·구조·신뢰도와 SQL 첫걸음](04-course3-prepare.md)
-* [05. 코스 4: Process — 더러운 데이터 클렌징 실전](05-course4-process.md)
-* [06. 코스 5: Analyze — 데이터 집계·결합과 인사이트 도출](06-course5-analyze.md)
-* [07. 코스 6: Share — Tableau Public 시각화와 스토리텔링](07-course6-share.md)
-* [08. 코스 7: Data Analysis with Python — Google Colab과 Pandas 실전](08-course7-python.md)
-* [09. 코스 8: AI Tools & Capstone 준비 — AI 분석 보조와 프로젝트 설계](09-course8-ai.md)
-* [10. 코스 9: Capstone & GitHub 포트폴리오 배포](10-course9-capstone.md)
-* [11. 수료 이후: 현실 점검과 다음 단계 로드맵](11-next-steps.md)
+| 챕터 | 한 줄 요약 |
+| :--- | :--- |
+| [00. 서문: 당신이 찾는 자격증이 맞는지부터 확인하세요](00-intro.md) | GA4·SQLD·ADsP와의 차이를 비교하고 수료증의 현실적 위상을 점검합니다. |
+| [01. 최신 커리큘럼 변화와 최소 비용 완주 전략](01-cost-and-strategy.md) | 구버전(R) 함정을 피하고 2~3개월 압축 수강·재정 지원으로 구독료를 줄입니다. |
+| [02. 코스 1: Foundations — 데이터 분석 기초와 사고방식](02-course1-foundations.md) | 분석 6단계 프레임워크, DA/DS/DE 직무 구분, Google Sheets 기초 탐색 수식을 익힙니다. |
+| [03. 코스 2: Ask — 데이터 기반 의사결정을 위한 문제 정의](03-course2-ask.md) | SMART 질문 변환, 1페이지 SOW, Scope Creep 방지와 핵심 KPI 계산식을 정리합니다. |
+| [04. 코스 3: Prepare — 데이터 수집·구조·신뢰도와 SQL 첫걸음](04-course3-prepare.md) | ROCCC 신뢰도 검증, 편향·개인정보(PII) 원칙, BigQuery Sandbox 기본 조회 SQL을 실습합니다. |
+| [05. 코스 4: Process — 더러운 데이터 클렌징 실전](05-course4-process.md) | 결측·중복·타입·이상치 정제 루틴과 `changelog.md` 검증 습관을 익힙니다. |
+| [06. 코스 5: Analyze — 데이터 집계·결합과 인사이트 도출](06-course5-analyze.md) | Google Sheets 다중 조건 함수·피벗과 SQL `GROUP BY`·`JOIN`·CTE 패턴을 실습합니다. |
+| [07. 코스 6: Share — Tableau Public 시각화와 스토리텔링](07-course6-share.md) | 차트 선택 기준, Tableau Public 무료 발행, 5초 레이아웃과 `So What?` 발표 구조를 정리합니다. |
+| [08. 코스 7: Data Analysis with Python — Google Colab과 Pandas 실전](08-course7-python.md) | 설치 없는 Google Colab 환경에서 Pandas 필수 패턴 6가지와 대표 에러 해결법을 다룹니다. |
+| [09. 코스 8: AI Tools & Capstone 준비 — AI 분석 보조와 프로젝트 설계](09-course8-ai.md) | 개인정보 마스킹·환각 검증 프롬프트 5종과 `assert` 검산으로 캡스톤을 사전 설계합니다. |
+| [10. 코스 9: Capstone & GitHub 포트폴리오 배포](10-course9-capstone.md) | Cyclistic 차별화 전략, 30초 컷 `README.md` 템플릿, GitHub Pages·Tableau 무료 배포를 마칩니다. |
+| [11. 수료 이후: 현실 점검과 다음 단계 로드맵](11-next-steps.md) | 채용 공고(JD) 간극 점검, 목적별 다음 단계 비교, 수료 후 3·6개월 실행 플랜을 제시합니다. |
 
 ---
 
