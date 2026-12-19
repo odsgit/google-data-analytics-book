@@ -8,3 +8,4 @@
 * [05. 코스 4: Process — 더러운 데이터 클렌징 실전](05-course4-process.md)
 * [06. 코스 5: Analyze — 데이터 집계·결합과 인사이트 도출](06-course5-analyze.md)
 * [07. 코스 6: Share — Tableau Public 시각화와 스토리텔링](07-course6-share.md)
+* [08. 코스 7: Data Analysis with Python — Google Colab과 Pandas 실전](08-course7-python.md)
