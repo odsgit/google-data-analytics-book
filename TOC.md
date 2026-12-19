@@ -7,3 +7,4 @@
 * [04. 코스 3: Prepare — 데이터 수집·구조·신뢰도와 SQL 첫걸음](04-course3-prepare.md)
 * [05. 코스 4: Process — 더러운 데이터 클렌징 실전](05-course4-process.md)
 * [06. 코스 5: Analyze — 데이터 집계·결합과 인사이트 도출](06-course5-analyze.md)
+* [07. 코스 6: Share — Tableau Public 시각화와 스토리텔링](07-course6-share.md)
