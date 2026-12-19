@@ -5,3 +5,4 @@
 * [02. 코스 1: Foundations — 데이터 분석 기초와 사고방식](02-course1-foundations.md)
 * [03. 코스 2: Ask — 데이터 기반 의사결정을 위한 문제 정의](03-course2-ask.md)
 * [04. 코스 3: Prepare — 데이터 수집·구조·신뢰도와 SQL 첫걸음](04-course3-prepare.md)
+* [05. 코스 4: Process — 더러운 데이터 클렌징 실전](05-course4-process.md)
